@@ -1,0 +1,10 @@
+body { background-color: #f5f8fc; }
+.barra { background-color: #1F4E79; }
+.pie { background-color: #1F4E79; color: #DCE6F1; }
+.titulo-pagina { color: #1F4E79; font-weight: 700; }
+.tabla-azul thead th { background-color: #2E74B5; color: #fff; border: none; }
+.tabla-azul tbody tr:nth-child(even) { background-color: #DCE6F1; }
+.btn-azul { background-color: #2E74B5; border-color: #2E74B5; color: #fff; }
+.btn-azul:hover { background-color: #1F4E79; border-color: #1F4E79; color: #fff; }
+.tarjeta-resumen { border-left: 6px solid #2E74B5; }
+.tarjeta-resumen .numero { font-size: 2.5rem; font-weight: 700; color: #1F4E79; }
