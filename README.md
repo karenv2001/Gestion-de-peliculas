@@ -12,7 +12,7 @@ Proyecto de la asignatura **Aplicaciones Web** (UNIANDES, sexto semestre). Es un
 
 ## Tecnologías
 
-- PHP 8 con PDO (consultas preparadas)
+- PHP 8 con PDO 
 - MySQL / MariaDB
 - HTML, CSS y Bootstrap 5
 - Variables de sesión de PHP para los mensajes
@@ -45,14 +45,8 @@ Gestion-de-peliculas/
 └── README.md
 ```
 
-## Cómo ejecutarlo
-
-1. Instalar XAMPP (o cualquier servidor con PHP y MySQL) y encender **Apache** y **MySQL**.
-2. Copiar la carpeta del proyecto dentro de `C:\xampp\htdocs\`.
-3. Abrir phpMyAdmin o MySQL Workbench y ejecutar el archivo `database/script.sql`.
-4. Revisar `config/conexion.php`. Por defecto usa host `localhost`, puerto `3306`, usuario `root` y sin contraseña. Si tu MySQL usa otro puerto, cámbialo en la variable `$puerto`.
-5. Entrar desde el navegador a `http://localhost/Gestion-de-peliculas/` (si cambiaste el puerto de Apache, agrégalo a la dirección, por ejemplo `http://localhost:8080/Gestion-de-peliculas/`).
 
 ## Autora
 
-Karen Jacqueline Vilela Vásquez, Ingeniería de Software, UNIANDES.
+Karen Jacqueline Vilela Vásquez, 
+
